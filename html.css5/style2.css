@@ -1,0 +1,136 @@
+@font-face {
+  font-family: 'Arimo';
+  src: url('fonts/Arimo-Regular.eot');
+  src: url('fonts/Arimo-Regular.eot?#iefix') format('embedded-opentype'),
+       url('fonts/Arimo-Regular.woff2') format('woff2'),
+       url('fonts/Arimo-Regular.woff') format('woff'),
+       url('fonts/Arimo-Regular.ttf') format('truetype'),
+       url('fonts/Arimo-Regular.svg#Arimo') format('svg');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Arimo';
+  src: url('fonts/Arimo-Bold.eot');
+  src: url('fonts/Arimo-Bold.eot?#iefix') format('embedded-opentype'),
+       url('fonts/Arimo-Bold.woff2') format('woff2'),
+       url('fonts/Arimo-Bold.woff') format('woff'),
+       url('fonts/Arimo-Bold.ttf') format('truetype'),
+       url('fonts/Arimo-Bold.svg#Arimo') format('svg');
+  font-weight: 700;
+}
+
+body {
+  margin: 0;
+  padding: 25px;
+  font-family: 'Arimo', sans-serif;
+  background-color: #3a4965;
+  color: #484848;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.table-2 {
+  width: 1140px;
+  border-collapse: collapse;
+  text-align: center;
+  background-color: #f2f2f2;
+  font-size: 16px;
+}
+
+.table-2 tr {
+  border-bottom: 2px solid #dcdcdc;
+}
+
+.table-2 tr:last-child {
+  border-bottom: none;
+}
+
+.table-2 th:nth-child(even),
+.table-2 td:nth-child(even) {
+  background-color: #e3e3e3;
+}
+
+.table-2 th {
+  height: 112px;
+  width: 157px;
+  font-size: 20px;
+}
+
+.table-2 th i {
+  font-size: 24px;
+  color: #848484;
+  margin-bottom: 8px;
+}
+
+.choose-box {
+  width: 200px !important;
+  background-color: #fafafa;
+  font-size: 14px !important;
+}
+
+.big-title {
+  font-size: 20px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.table-2 td {
+  height: 167px;
+  line-height: 1.5;
+}
+
+.plan-card {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.green { background-color: #89c331 !important; }
+.red   { background-color: #f04a56 !important; }
+.teal  { background-color: #20807c !important; }
+
+.plan-title {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.price-box {
+  margin-bottom: 12px;
+}
+
+.big-num {
+  font-size: 36px;
+}
+
+.price-box sup {
+  font-size: 18px;
+}
+
+.per-month {
+  font-size: 14px;
+  margin-left: 4px;
+}
+
+.btn {
+  width: 145px;
+  height: 44px;
+  background-color: #484848;
+  border: none;
+  border-bottom: 5px solid #343434;
+  border-radius: 5px;
+  color: #ffffff;
+  font-family: 'Arimo', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}

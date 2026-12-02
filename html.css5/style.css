@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3a4965;
+    font-family: 'Arimo', Arial, sans-serif;
+    color: #484848;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.pricing-table {
+    width: 1140px;
+    border-collapse: collapse;
+    background-color: #fafafa;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.pricing-table th,
+.pricing-table td {
+    width: 277px;
+    border-right: 2px solid #dcdcdc;
+}
+
+.pricing-table th:first-child,
+.pricing-table td:first-child {
+    width: 310px;
+}
+
+.pricing-table th:last-child,
+.pricing-table td:last-child {
+    border-right: none;
+}
+
+.plan-choose {
+    background-color: #fafafa;
+    padding: 30px;
+}
+
+.choose-sub {
+    display: block;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.choose-main {
+    display: block;
+    font-size: 30px;
+    line-height: 28px;
+}
+
+.plan-header {
+    height: 70px;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.plan-ultimate {
+    font-size: 30px;
+}
+
+.bg-green {
+    background-color: #89c331;
+}
+
+.bg-red {
+    background-color: #f04a56;
+}
+
+.bg-teal {
+    background-color: #20807c;
+}
+
+/* Ячейки с ценами */
+.price-cell {
+    height: 86px;
+    background-color: #fafafa;
+}
+
+.price-box {
+    display: inline-flex;
+    align-items: center;
+}
+
+.price-dollars {
+    font-size: 60px;
+    line-height: 60px;
+    font-weight: bold;
+}
+
+.price-right {
+    text-align: left;
+    margin-left: 5px;
+}
+
+.price-cents {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.price-period {
+    display: block;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.pricing-table tbody tr {
+    height: 69px;
+    font-size: 16px;
+}
+
+.pricing-table tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+
+.pricing-table tbody tr:nth-child(even) {
+    background-color: #e3e3e3;
+}
+
+.pricing-table tbody i {
+    color: #848484;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.pricing-table tfoot tr {
+    height: 110px;
+}
+
+.footer-contact {
+    background-color: #dddddd;
+}
+
+.footer-standard,
+.footer-premium {
+    background-color: #eeeeee;
+}
+
+.footer-ultimate {
+    background-color: #f4f4f4;
+}
+
+.btn {
+    display: inline-block;
+    width: 192px;
+    height: 49px;
+    line-height: 49px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.btn-dark {
+    background-color: #484848;
+    border-bottom: 7px solid #404040;
+}
+
+.btn-green {
+    background-color: #89c331;
+    border-bottom: 7px solid #79b027;
+}
+
+.btn-red {
+    background-color: #f04a56;
+    border-bottom: 7px solid #df3a46;
+}
+
+.btn-teal {
+    background-color: #20807c;
+    border-bottom: 7px solid #16736f;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
